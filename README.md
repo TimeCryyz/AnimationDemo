@@ -297,14 +297,5 @@ mingw32-make
 
 ---
 
-## Ссылка на Git-репозиторий
 
-Репозиторий проекта: `https://github.com/<ваш-логин>/AnimationDemo` (замените на реальный адрес после публикации).
-
-Рекомендуемая история коммитов:
-
-1. `init: каркас AnimationDemo`
-2. `feat: SpinnerWidget с Q_PROPERTY angle`
-3. `feat: анимации geometry и spinColor, QEasingCurve`
-4. `feat: группы, fade-диалог и уведомление`
 5. `docs: README с отчётом и ответами на вопросы`
